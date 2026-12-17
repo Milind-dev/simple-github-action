@@ -1,3 +1,6 @@
+# this is a simple github action workflow file
+# manually from github action UI
+
 name: First Workflow
 on: workflow_dispatch
 jobs:
@@ -8,4 +11,3 @@ jobs:
       run : echo "Hello this is first github workflow"
     - name: Bye Github Action
       run : echo "Hello this is first github workflow"
-  
