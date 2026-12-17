@@ -1,8 +1,8 @@
 
-name: parallel sequencial workflow types
+name: jobs
 on:
   workflow_run:
-    workflows: [first_workflow]
+    workflows: [First Workflow]
     types:
       - completed
 jobs:
