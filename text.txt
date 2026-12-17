@@ -9,3 +9,55 @@ jobs:
     - name: Bye Github Action
       run : echo "Hello this is first github workflow"
   
+
+  +++++++++++++++++++++++
+
+
+  # after push
+name: Second Workflow
+on: push
+jobs:
+  second-job:
+   runs-on: ubuntu-latest
+   steps:
+    - name: Hello Github Action
+      run : echo "Hello this is second github workflow"
+    - name: Bye Github Action
+      run : echo "Hello this is second github workflow"
+  twillo-job:
+   runs-on: ubuntu-latest
+   steps:
+    - name: Hello Github Action
+      run : echo "Hello this is twillo github workflow"
+    - name: Bye Github Action
+      run : echo "Hello this is twillo github workflow"
+      
+
+++++++++++++++++++++++++++++++
+  on: 
+    push: 
+      workflow_dispatch
+
++++++++++++ first yml +++++++++++++
+
+name: First Workflow
+on: push
+jobs:
+  first-job:
+   runs-on: ubuntu-latest
+   steps:
+    - name: checkout
+      action : actions/checkout@v4
+      with:
+        node_version: '24'
+        cache: 'npm'
+
+    - name: install dependencies
+      run : npm ci
+
+    - name: make react build
+      run : npm run build
+
+
+
+
