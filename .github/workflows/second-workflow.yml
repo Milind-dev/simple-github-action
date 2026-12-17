@@ -1,6 +1,6 @@
 # after push
 name: Second Workflow
-on: push
+on:  workflow_dispatch
 jobs:
   second-job:
    runs-on: ubuntu-latest
