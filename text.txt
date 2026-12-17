@@ -83,8 +83,11 @@ jobs:
 
 ============= jobs ============
 +++++++++++++++++++++++++++++++++++
-on: push
-
+1 - on: push
+2 - on: 
+      workflows_run: [first_workflow]
+      types:
+       - completed
 
 
 name: parallel sequencial workflow
