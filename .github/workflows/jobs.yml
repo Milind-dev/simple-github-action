@@ -1,6 +1,6 @@
 
 name: parallel sequencial workflow
-on: workflow_dispatch
+on: push
 jobs:
   validate-html:
     runs-on: ubuntu-latest

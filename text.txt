@@ -81,7 +81,11 @@ jobs:
         run: node --check script.js
 
 
-+++++ jobs
+============= jobs ============
++++++++++++++++++++++++++++++++++++
+on: push
+
+
 
 name: parallel sequencial workflow
 on: workflow_dispatch
