@@ -9,5 +9,7 @@ jobs:
    steps:
     - name: Hello Github Action
       run : echo "Hello this is first github workflow"
-    - name: Bye Github Action
+    - name: conditional jobs failed
       run : echo "Hello this is first github workflow"
+    - name: Bye Github Action
+      run : exit 1
