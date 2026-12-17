@@ -7,7 +7,7 @@ jobs:
     - name: checkout
       uses : actions/checkout@v4
       with:
-        node_version: 24
+        node_version: 20
         cache: npm
 
     - name: install dependencies
