@@ -33,7 +33,7 @@ jobs:
     # needs: [validate-html, validate-js]
     steps:
       - name: get repo code
-        uses: actions/checkout@v4
+        uses: actions/checkut@v4
 
       - name: validate html file
         run: test -f index.html
